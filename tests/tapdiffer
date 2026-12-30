@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 #
 # tapdiffer - Render diff between input and checkfile as a TAP report
 #

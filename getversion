@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 #
 # getversion - get the librarty version by analyzing its header
 #

@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 #
 # cmpdiffer - Render binary cm[ between input and checkfile as a TAP report
 #
