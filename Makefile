@@ -110,10 +110,6 @@ SHARED_LIBS = $(LIBGIFSO) $(LIBUTILSO)
 STATIC_LIBS = libgif.a libutil.a
 
 all: shared-lib static-lib $(UTILS)
-ifeq ($(UNAME), Darwin)
-else
-	$(MAKE) -C doc
-endif
 
 $(UTILS):: $(STATIC_LIBS)
 
@@ -169,7 +165,7 @@ spellcheck:
 ifeq ($(UNAME), Darwin)
 install: all install-bin install-include install-lib
 else
-install: all install-bin install-include install-lib install-man install-doc
+install: all install-bin install-include install-lib
 endif
 
 install-bin: $(INSTALLABLE)
